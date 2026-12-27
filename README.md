@@ -8,7 +8,7 @@ A collection of college mini-projects built in different languages while learnin
 | --- | --- | --- |
 | `jobPortal.cpp` | C++ | Console-based job portal mini-project |
 | `Ecommerce.sql` | SQL | E-commerce database schema and queries (DBMS practice) |
-| `tripshare_index.html` | HTML | TripShare web page — front-end practice; see the full-stack version in [tripshare-india](https://github.com/RahulKumar-devhub/tripshare-india) |
+| `tripshare_index.html` | HTML | TripShare web page — front-end practice; see the full-stack version in [tripshare-india](https://github.com/rahulcodes1818/tripshare-india) |
 | `VoiceController.py` | — | Voice controller coursework experiment |
 
 ## ▶️ Running
@@ -19,4 +19,4 @@ A collection of college mini-projects built in different languages while learnin
 
 ## 👤 Author
 
-**Rahul Kumar** — MCA @ Chandigarh University · Aspiring SDE · [@RahulKumar-devhub](https://github.com/RahulKumar-devhub)
+**Rahul Kumar** — MCA @ Chandigarh University · Aspiring SDE · [@rahulcodes1818](https://github.com/rahulcodes1818)
